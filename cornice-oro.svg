@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="360" viewBox="0 0 360 360">
+  <defs>
+    <linearGradient id="oro" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="120">
+      <stop offset="0" stop-color="#f6e3a1"/><stop offset=".45" stop-color="#d4af37"/><stop offset="1" stop-color="#d4af37"/>
+    </linearGradient>
+    <g id="angolo" fill="none" stroke="url(#oro)" stroke-linecap="round">
+      <path stroke-width="4" stroke-linecap="butt" d="M120 8H40C40 26 26 40 8 40V120"/>
+      <path stroke-width="1.5" stroke-linecap="butt" d="M120 20H52C50 37 37 50 20 52V120"/>
+      <circle cx="17" cy="17" r="7" fill="url(#oro)" stroke="none"/>
+      <path stroke-width="2.6" d="M50 50C66 34 92 32 100 44C106 54 96 64 87 59C80 55 84 46 91 48"/>
+      <path stroke-width="2.6" d="M50 50C34 66 32 92 44 100C54 106 64 96 59 87C55 80 46 84 48 91"/>
+      <path stroke-width="2" d="M50 50C62 62 68 68 78 78"/>
+      <g fill="url(#oro)" stroke="none">
+        <path d="M78 78C66 78 61 73 60 60C73 61 78 66 78 78Z"/>
+        <path d="M68 40C70 31 77 27 86 28C82 36 77 40 68 40Z"/>
+        <path d="M40 68C31 70 27 77 28 86C36 82 40 77 40 68Z"/>
+        <circle cx="86" cy="86" r="3"/><circle cx="108" cy="36" r="2.4"/><circle cx="36" cy="108" r="2.4"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#angolo"/>
+  <use xlink:href="#angolo" transform="translate(360 0) scale(-1 1)"/>
+  <use xlink:href="#angolo" transform="translate(0 360) scale(1 -1)"/>
+  <use xlink:href="#angolo" transform="translate(360 360) scale(-1 -1)"/>
+  <g stroke="#d4af37" fill="none">
+    <path stroke-width="4" d="M120 8H240M120 352H240M8 120V240M352 120V240"/>
+    <path stroke-width="1.5" d="M120 20H240M120 340H240M20 120V240M340 120V240"/>
+  </g>
+</svg>
